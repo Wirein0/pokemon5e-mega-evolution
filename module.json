@@ -1,0 +1,12 @@
+{
+  "id": "pokemon5e-mega-evolution",
+  "title": "Pokémon 5e - Mega Evolution (socket owner)",
+  "description": "Owns the socket namespace the Mega Evolution Hotbar macro uses (via socketlib) to broadcast its transform animation to every connected client. Has no code of its own - all the actual logic lives in the macro.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Maxwell" }],
+  "compatibility": { "minimum": "11", "verified": "13" },
+  "socket": true,
+  "relationships": {
+    "requires": [{ "id": "socketlib", "type": "module" }]
+  }
+}
