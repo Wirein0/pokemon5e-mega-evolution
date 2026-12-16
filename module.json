@@ -6,6 +6,8 @@
   "authors": [{ "name": "Maxwell" }],
   "compatibility": { "minimum": "11", "verified": "13" },
   "socket": true,
+  "manifest": "https://github.com/Wirein0/pokemon5e-mega-evolution/releases/latest/download/module.json",
+  "download": "https://github.com/Wirein0/pokemon5e-mega-evolution/releases/latest/download/module.zip",
   "relationships": {
     "requires": [{ "id": "socketlib", "type": "module" }]
   }
